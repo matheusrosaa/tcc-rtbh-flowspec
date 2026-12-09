@@ -1,0 +1,31 @@
+Building configuration...
+
+Current configuration:
+!
+frr version 8.1
+frr defaults traditional
+hostname teste-zebra
+log file /tmp/bgp_teste/zebra.log
+no ip forwarding
+no ipv6 forwarding
+hostname teste-bgpd
+log file /tmp/bgp_teste/bgpd.log
+hostname teste-pbrd
+log file /tmp/bgp_teste/pbrd.log
+hostname matheus-VirtualBox
+service integrated-vtysh-config
+!
+debug zebra pbr
+!
+router bgp 65001
+ bgp router-id 1.1.1.1
+ neighbor 10.9.0.1 remote-as 65001
+ neighbor 10.9.0.1 passive
+ !
+ address-family ipv4 flowspec
+  neighbor 10.9.0.1 activate
+  local-install any
+ exit-address-family
+exit
+!
+end

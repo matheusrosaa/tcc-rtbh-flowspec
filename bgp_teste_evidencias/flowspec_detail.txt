@@ -1,0 +1,10 @@
+BGP flowspec entry: (flags 0x418)
+	Destination Address 10.0.2.100/32
+	IP Protocol = 6 
+	Destination Port = 80 
+	TCP Flags ∋ 2
+	FS:rate 0.000000
+	received for 00:03:03
+	not installed in PBR
+
+Displayed  1 flowspec entries
