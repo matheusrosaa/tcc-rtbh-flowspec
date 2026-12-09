@@ -1,0 +1,7 @@
+cenario,rodadas,taxa_media_pct,taxa_dp,sucessos,acessos,tempo_mediano_ms,pps_mediana,pps_min,pps_max
+sem_ataque,10,100.0,0.0,200,200,1.07,0,0,1
+sem_defesa,10,8.5,7.5,17,200,1986.39,46262,46234,46298
+rtbh,10,0.0,0.0,0,200,,0,0,0
+flowspec_porta,10,0.0,0.0,0,200,,0,0,1
+flowspec_origem,10,6.0,4.6,12,200,2023.99,46284,46222,46306
+flowspec_permitir,10,100.0,0.0,200,200,1.15,0,0,1
