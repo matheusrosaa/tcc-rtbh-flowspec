@@ -1,0 +1,38 @@
+condicoes no arquivo: ['semcookies_rand']
+rodadas completas: 10 | incompletas descartadas: 0
+
+sem_ataque (rodadas: 10)
+  taxa de sucesso por rodada: media 100.0% | dp 0.0 | min 100.0 | max 100.0
+  acessos com sucesso no total: 200 de 200
+  tempo mediano (rodadas com sucesso: 10): mediana 1.07 ms | faixa 1.03 a 1.16 ms
+  pps na vitima: mediana 0 | faixa 0 a 1
+
+sem_defesa (rodadas: 10)
+  taxa de sucesso por rodada: media 8.5% | dp 7.5 | min 0.0 | max 25.0
+  acessos com sucesso no total: 17 de 200
+  tempo mediano (rodadas com sucesso: 8): mediana 1986.39 ms | faixa 29.57 a 2992.75 ms
+  pps na vitima: mediana 46262 | faixa 46234 a 46298
+
+rtbh (rodadas: 10)
+  taxa de sucesso por rodada: media 0.0% | dp 0.0 | min 0.0 | max 0.0
+  acessos com sucesso no total: 0 de 200
+  tempo: nenhum acesso concluiu em nenhuma rodada
+  pps na vitima: mediana 0 | faixa 0 a 0
+
+flowspec_porta (rodadas: 10)
+  taxa de sucesso por rodada: media 0.0% | dp 0.0 | min 0.0 | max 0.0
+  acessos com sucesso no total: 0 de 200
+  tempo: nenhum acesso concluiu em nenhuma rodada
+  pps na vitima: mediana 0 | faixa 0 a 1
+
+flowspec_origem (rodadas: 10)
+  taxa de sucesso por rodada: media 6.0% | dp 4.6 | min 0.0 | max 15.0
+  acessos com sucesso no total: 12 de 200
+  tempo mediano (rodadas com sucesso: 8): mediana 2023.99 ms | faixa 1016.20 a 2899.62 ms
+  pps na vitima: mediana 46284 | faixa 46222 a 46306
+
+flowspec_permitir (rodadas: 10)
+  taxa de sucesso por rodada: media 100.0% | dp 0.0 | min 100.0 | max 100.0
+  acessos com sucesso no total: 200 de 200
+  tempo mediano (rodadas com sucesso: 10): mediana 1.15 ms | faixa 0.93 a 1.31 ms
+  pps na vitima: mediana 0 | faixa 0 a 1

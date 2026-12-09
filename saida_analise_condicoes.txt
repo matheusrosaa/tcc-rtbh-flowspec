@@ -1,0 +1,33 @@
+condicao A ['comcookies_unica'] | rodadas completas: 10 | descartadas: 0
+condicao B ['semcookies_rand'] | rodadas completas: 10 | descartadas: 0
+condicao C ['comcookies_rand'] | rodadas completas: 10 | descartadas: 0
+condicao D ['semcookies_unica'] | rodadas completas: 10 | descartadas: 0
+
+ACESSOS COM SUCESSO (total de acessos, 10 rodadas x 20)
+cenario           A             B             C             D             
+sem_ataque        200/200       200/200       200/200       200/200       
+sem_defesa        197/200       17/200        200/200       107/200       
+rtbh              0/200         0/200         0/200         0/200         
+flowspec_porta    0/200         0/200         0/200         0/200         
+flowspec_origem   200/200       12/200        200/200       200/200       
+flowspec_permitir 200/200       200/200       200/200       200/200       
+
+PPS NA VITIMA (mediana das rodadas)
+cenario           A             B             C             D             
+sem_ataque        0             0             0             0             
+sem_defesa        46227         46262         43230         46268         
+rtbh              0             0             0             0             
+flowspec_porta    0             0             0             0             
+flowspec_origem   0             46284         43143         0             
+flowspec_permitir 0             0             1             1             
+
+TEMPO MEDIANO DO ACESSO (ms; mediana das rodadas com sucesso)
+cenario           A             B             C             D             
+sem_ataque        1.06          1.07          1.10          1.12          
+sem_defesa        7.02          1986.39       1.47          2.51          
+rtbh              -             -             -             -             
+flowspec_porta    -             -             -             -             
+flowspec_origem   1.17          2023.99       1.48          1.11          
+flowspec_permitir 1.16          1.15          1.16          1.08          
+
+arquivos gravados em resultados_comparacao/

@@ -1,0 +1,21 @@
+rodadas completas: 10 | incompletas descartadas: 1
+
+baseline (n=10)
+  perda: media 0.0% | dp 0.0 | IC95% +-0.0 | min 0.0 | max 0.0
+  latencia media: 0.088 ms | dp 0.016 | IC95% +-0.012 | min 0.052 | max 0.113
+  pps (mediana de cada rodada): media 4 | min 3 | max 5
+
+sem_mitigacao (n=10)
+  perda: media 21.4% | dp 11.0 | IC95% +-7.8 | min 4.9 | max 39.7
+  latencia media: 19.569 ms | dp 6.794 | IC95% +-4.860 | min 2.703 | max 25.062
+  pps (mediana de cada rodada): media 45950 | min 45777 | max 46093
+
+rtbh (n=10)
+  perda: media 100.0% | dp 0.0 | IC95% +-0.0 | min 100.0 | max 100.0
+  latencia: sem resposta em todas as rodadas
+  pps (mediana de cada rodada): media 0 | min 0 | max 0
+
+flowspec (n=10)
+  perda: media 0.0% | dp 0.0 | IC95% +-0.0 | min 0.0 | max 0.0
+  latencia media: 0.038 ms | dp 0.005 | IC95% +-0.004 | min 0.033 | max 0.051
+  pps (mediana de cada rodada): media 3 | min 0 | max 5
